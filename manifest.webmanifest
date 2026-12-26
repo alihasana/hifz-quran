@@ -1,0 +1,12 @@
+{
+  "name": "Hifz Companion",
+  "short_name": "Hifz",
+  "start_url": "/hifz-quran/",
+  "scope": "/hifz-quran/",
+  "display": "standalone",
+  "background_color": "#F6F2E9",
+  "theme_color": "#C5A059",
+  "icons": [
+    { "src": "/hifz-quran/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
